@@ -1,0 +1,48 @@
+{
+  "guilds": {
+    "1295169214147199037": {
+      "logChannelId": "1512615106717155479",
+      "welcomeBackground": "https://cdn.discordapp.com/ephemeral-attachments/1512828371220955168/1512831752349945876/Ekran_goruntusu_2026-06-05_162501.png?ex=6a2585dc&is=6a24345c&hm=5573a0d93aeffe73080812f48ab9176ab370d22f0df66ebc31bc5e8ed89e11f1&",
+      "welcomeJoinEmoji": "<a:e_:1512792060762001448>",
+      "welcomeLeaveEmoji": "<a:asicamkendimi:1489326055402504414>",
+      "digitEmojis": {
+        "0": "<:1487471052211749106:1512829745891512431>",
+        "1": "<:1487471055391035504:1512829500805877880>",
+        "2": "<:1487471059266699324:1512829525581500456>",
+        "3": "<:1487471062210838688:1512829550231556146>",
+        "4": "<:1487471065314758847:1512829569131085894>",
+        "5": "<:14874710673112474911:1512829588567363695>",
+        "6": "<:1487471070838788107:1512830778151538810>",
+        "7": "<:1487471081894838353:1512830009197334668>",
+        "8": "<:1487471047459471410:1512829931363504220>",
+        "9": "<:1487471049691103282:1512829847821619370>"
+      },
+      "voiceChannelId": "1484265228798525532",
+      "ticketPanelChannelId": "1484264739453407404",
+      "ticketCategoryId": "1484264493629575421",
+      "ticketClosedCategoryId": "1484264493629575421",
+      "supportRoleId": "1512615524692004985",
+      "panelImage": "https://cdn.discordapp.com/ephemeral-attachments/1512777397290668148/1512870840675340428/Baslksz1047_20260531175243.png?ex=6a25aa44&is=6a2458c4&hm=5e1e72eb6a9fcdfd52cbebd40aeb33d02d7e7908bbca7ce33685c1309e868add&",
+      "panelThumb": "https://cdn.discordapp.com/ephemeral-attachments/1512777397290668148/1512832567018258623/lv_0_20260530224208-ezgif.com-optimize.gif?ex=6a25869f&is=6a24351f&hm=179b701316870b56af1089e427eeec1f5a1ba27cd55ec8fd198bf76a043ed39d&",
+      "brandName": "Trleaks Bot's",
+      "ticketAboutEmoji": "<a:1404771188110004275:1512874205161455807>",
+      "ticketNoticeEmoji": "<a:duyuru:1512873700658118798>",
+      "ticketNoticeTitle": "Bilgilendirme:",
+      "ticketNoticeText": "pack reshade vb sormak icin ticket acmayınız.",
+      "buttonLabels": {
+        "satin": "Satın Alım",
+        "teknik": "Teknik Destek",
+        "partner": "Partner",
+        "diger": "Diğer Kategoriler"
+      },
+      "buttonEmojis": {
+        "satin": "<:Dgn:1512792446520655942>",
+        "teknik": "<a:Ayarlar:1512555787480993913>",
+        "partner": "<a:PARTNER:1512792157159817316>",
+        "diger": "<a:unlemsel:1512792770442563774>"
+      },
+      "closeButtonEmoji": "<a:close76:1512876210974101744>",
+      "ticketInfoEmoji": "✨"
+    }
+  }
+}
